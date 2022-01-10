@@ -1,0 +1,6 @@
+*.log
+*.pos
+*.db
+.env
+node_modules/
+__pycache__/
